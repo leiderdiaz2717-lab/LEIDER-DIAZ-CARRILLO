@@ -2,9 +2,9 @@
 
 <img src="https://avatars.githubusercontent.com/leiderdiaz" width="120" style="border-radius: 50%"/>
 
-# 👋 Hola, soy Leider Díaz
+# 👋 Hola, soy Leider Díaz Carrillo
 
-### Desarrollador Flutter & .NET | Cartagena, Colombia 🇨🇴
+### Desarrollador de Software | Cartagena, Colombia 🇨🇴
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/leiderdiaz)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leiderdiaz2717@gmail.com)
